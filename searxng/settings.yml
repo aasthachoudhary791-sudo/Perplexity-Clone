@@ -1,0 +1,15 @@
+use_default_settings: true
+
+server:
+  secret_key: "YOUR_NEW_SECRET"
+  image_proxy: true
+  bind_address: 0.0.0.0
+  port: 8080
+
+search:
+  formats:
+    - html
+    - json
+
+limiter:
+  enabled: false
